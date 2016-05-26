@@ -1,5 +1,3 @@
-Welcome to the bspline-fortran wiki!
-
 [[bspline-fortran.png]]
 
 ### Projects using bspline-fortran
