@@ -11,6 +11,7 @@
 
 [ [Google Scholar Search] ](https://scholar.google.com/scholar?hl=en&q=bspline-fortran)
 
+* S. Nordgreen, "[Computing hyperbolic Lagrangian coherent structures in three-dimensional flows from their variational theory](https://brage.bibsys.no/xmlui/handle/11250/2557607)", NTNU, 2018.
 * J. Williams, R. D. Falck, and I. B. Beekman. "[Application of Modern Fortran to Spacecraft Trajectory Design and Optimization](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20180000413.pdf)", 2018 Space Flight Mechanics Meeting, AIAA SciTech Forum, (AIAA 2018-1451)
 * J. Finn, R. Watteaux, and A. Lawrie, "[libcfd2lcs: A general purpose library for computation of Lagrangian coherent structures during CFD simulation](http://www.archer.ac.uk/community/eCSE/eCSE04-14/eCSE04-14-TechnicalReport.pdf)", February 16, 2017
 * Y. Choi, M. Gouin, G. Ducrozet, B. Bouscasse, and P. Ferran, "[Grid2Grid: HOS Wrapper Program for CFD solvers](https://www.researchgate.net/publication/322221229_Grid2Grid_HOS_Wrapper_Program_for_CFD_solvers)", 17 November, 2017
