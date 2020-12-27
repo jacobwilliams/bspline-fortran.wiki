@@ -12,6 +12,7 @@
 
 [ [Google Scholar Search] ](https://scholar.google.com/scholar?hl=en&q=bspline-fortran)
 
+* T. Nordam and R. Duran, "[Numerical integrators for Lagrangian oceanography](https://gmd.copernicus.org/articles/13/5935/2020/)", Geosci. Model Dev., 13, 5935–5957, 2020
 * A. M. T. Løken, "[Computing Hyperbolic Lagrangian Coherent Structures in Three-Dimensional Flow Systems](https://brage.bibsys.no/xmlui/handle/11250/2557608)", NTNU, 2018.
 * S. Nordgreen, "[Computing Hyperbolic Lagrangian Coherent Structures in Three-Dimensional Flows from their Variational Theory](https://brage.bibsys.no/xmlui/handle/11250/2557607)", NTNU, 2018.
 * J. Williams, R. D. Falck, and I. B. Beekman. "[Application of Modern Fortran to Spacecraft Trajectory Design and Optimization](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20180000413.pdf)", 2018 Space Flight Mechanics Meeting, AIAA SciTech Forum, (AIAA 2018-1451)
