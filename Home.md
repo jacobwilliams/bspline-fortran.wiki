@@ -13,6 +13,7 @@
 
 [ [Google Scholar Search] ](https://scholar.google.com/scholar?hl=en&q=bspline-fortran)
 
+* Hayley J. Macpherson, "[Cosmological distances with general-relativistic ray tracing: framework and comparison to cosmographic predictions](https://arxiv.org/abs/2209.06775)", arXiv:2209.06775 [astro-ph.CO]
 * J. Tyler and A. Wittig, "[On asteroid retrieval missions enabled by invariant manifold dynamics](https://www.sciencedirect.com/science/article/abs/pii/S0094576521001156)", Acta Astronautica, Volume 183, June 2021, Pages 43-51
 * T. Nordam and R. Duran, "[Numerical integrators for Lagrangian oceanography](https://gmd.copernicus.org/articles/13/5935/2020/)", Geosci. Model Dev., 13, 5935–5957, 2020
 * A. M. T. Løken, "[Computing Hyperbolic Lagrangian Coherent Structures in Three-Dimensional Flow Systems](https://brage.bibsys.no/xmlui/handle/11250/2557608)", NTNU, 2018.
